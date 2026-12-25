@@ -66,7 +66,7 @@ An error looks like this. The important part is marked.
 | No **Use this template** button | Sign in, then open the link again. |
 | No pencil on the diary | You are on the ZENAIZ page. Open **your own copy**. |
 | Your copy says **Public** | Ask your mentor to help you make it private. |
-| Clone, push, pull or a team repo | Open the [GitHub Guide](../2-github/GitHub-Guide.pdf). Page 17 lists the messages and fixes. |
+| Clone, push, pull or a team repo | Open the [GitHub Guide](../GitHub-Guide.pdf). Page 17 lists the messages and fixes. |
 | Your change is not there | Choose **Commit changes** in the small window too. Then refresh the page. |
 
 **Want to start a notebook again?** Import **mangolane_notebooks.zip** one more time. Databricks makes a fresh copy.
