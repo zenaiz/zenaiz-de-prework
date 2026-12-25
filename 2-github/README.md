@@ -8,7 +8,7 @@
 
 This page has all you need for the pre-work. For more help, or when you start to use VS Code and work in a team, open the guide.
 
-<p><a href="GitHub-Guide.pdf"><img src="../help/images/github-guide.svg" width="100%" alt="GitHub Guide. Pages with real screenshots. Template, clone, push, pull and collaborators. Choose to open the PDF."></a></p>
+<p><a href="../GitHub-Guide.pdf"><img src="../help/images/github-guide.svg" width="100%" alt="GitHub Guide. Pages with real screenshots. Template, clone, push, pull and collaborators. Choose to open the PDF."></a></p>
 
 | | In this topic | Time |
 |:---:|---|---:|
@@ -85,7 +85,7 @@ Work in **your own copy**, not on the ZENAIZ page.
 
 ## <img src="../help/images/do.svg" width="30" align="top" alt=""> C. Invite your mentor
 
-In your copy, open **Settings → Collaborators → Add people**. Enter the GitHub username your coordinator gave you. You don’t need to wait for them to accept. **Want to see the screens?** Open page 9 of the [GitHub Guide](GitHub-Guide.pdf).
+In your copy, open **Settings → Collaborators → Add people**. Enter the GitHub username your coordinator gave you. You don’t need to wait for them to accept. **Want to see the screens?** Open page 9 of the [GitHub Guide](../GitHub-Guide.pdf).
 
 <a name="files"></a>
 
