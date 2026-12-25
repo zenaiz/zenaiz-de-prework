@@ -16,11 +16,28 @@ Go from top to bottom. Choose a topic to open it.
 
 <a href="1-problem/README.md"><img src="help/images/step1.svg" width="100%" align="top" alt="Topic 1. The Problem. Start here. Meet MangoLane and make your guess. 1 hour."></a><a href="2-github/README.md"><img src="help/images/step2.svg" width="100%" align="top" alt="Topic 2. GitHub. Get your own copy and start a case diary. 1 hour."></a><a href="3-databricks/README.md"><img src="help/images/step3.svg" width="100%" align="top" alt="Topic 3. Databricks. Set up, run a notebook and see the data. 2 hours."></a><a href="4-sql/README.md"><img src="help/images/step4.svg" width="100%" align="top" alt="Topic 4. SQL. Ask questions and find why the teams differ. 3 hours."></a><a href="5-python/README.md"><img src="help/images/step5.svg" width="100%" align="top" alt="Topic 5. Python for Data. Clean the data and find the true number. 3 hours."></a><a href="6-pipeline/README.md"><img src="help/images/step6.svg" width="100%" align="top" alt="Topic 6. Pipeline Teaser. Press Run and watch it work by itself. 1 hour."></a><a href="7-finish/README.md"><img src="help/images/step7.svg" width="100%" align="top" alt="Topic 7. Tell the Manager. Make one chart and give one clear answer. 1 hour."></a><a href="7-finish/README.md#ready"><img src="help/images/step8.svg" width="100%" align="top" alt="Ready for the program. You solved a real data problem, and you can explain it."></a>
 
-## Inside every topic
+## What you’ll do
 
-| <img src="help/images/read.svg" width="40" alt=""><br>Read | <img src="help/images/do.svg" width="40" alt=""><br>Do | <img src="help/images/check.svg" width="40" alt=""><br>Check | <img src="help/images/diary.svg" width="40" alt=""><br>Diary |
-|:---:|:---:|:---:|:---:|
-| One short page with pictures | Run it, then change one small thing | A few quick questions | One line about what you found |
+You’ll work in **Databricks**, a tool that real data teams use. This is one of the charts you’ll make.
+
+<p><img src="help/images/db-15-bar.webp" width="100%" alt="A bar chart of orders by hour in Databricks, with a tall evening peak"></p>
+
+| | |
+|---|---|
+| **3 connected tables** | 51,202 orders, 7,999 customers and 12 stores |
+| **9 notebooks** | More than 60 examples to run and change |
+| **20 practice tasks** | With explained answers |
+| **1 mystery** | And a few surprises hidden in the data |
+
+## What is in each folder
+
+| Folder | What it holds |
+|---|---|
+| **1-problem** to **7-finish** | One guide for each topic. Follow them in order. |
+| [data](data/README.md) | The data files, with every column explained |
+| [notebooks](notebooks/README.md) | The nine notebooks for Databricks |
+| [my-case-diary.md](my-case-diary.md) | Your diary. Add one line after each topic. |
+| [help](help/README.md) | What to do when you are stuck |
 
 ## Good to know
 
@@ -28,10 +45,10 @@ Go from top to bottom. Choose a topic to open it.
 - **Nothing to install.** Everything opens in your browser. You need a laptop and internet.
 - **Everything is free.** Never enter a payment card.
 - **No marks.** You can’t break anything, so try things.
-- **Stuck for 15 minutes?** Open the hint, then the [Help page](help/README.md), then ask your mentor.
+- **Stuck for 15 minutes?** Open the [Help page](help/README.md), then ask your mentor.
 
 ---
 
-[Help](help/README.md) · [Credits](help/credits.md) · [Databricks Setup Guide (PDF)](3-databricks/Databricks-Setup-Guide.pdf)
+[Help](help/README.md) · [Credits](help/credits.md)
 
 MangoLane is a fictional company. All people, orders and numbers are made up for learning. © ZENAIZ Labs Private Limited. For the personal learning of enrolled students. Please do not republish or use commercially.
