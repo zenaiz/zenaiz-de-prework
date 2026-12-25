@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MangoLane morning dashboard</title>
+<style>
+:root{--ink:#24123f;--purple:#4a1d8c;--deep:#2e1260;--lilac:#ddd2f5;--wall:#f1ecfb;--mango:#ffb629;--leaf:#0b7f6e;--red:#c8432a;--soft:#5b4d75}
+*{box-sizing:border-box}body{margin:0;background:var(--wall);color:var(--ink);font:17px/1.45 "Segoe UI",system-ui,sans-serif}
+header{background:#fff;border-bottom:5px solid var(--mango)}header>div{max-width:1080px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:24px;font-weight:700}.brand span{color:#b86f00}header img{height:46px}
+main{max-width:1080px;margin:auto;padding:28px 24px 48px}h1{font-size:34px;line-height:1.15;margin:0 0 4px}h2{font-size:20px;margin:0 0 14px}p{margin:0;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}nav button{font:inherit;font-weight:600;border:2px solid var(--lilac);background:#fff;color:var(--purple);border-radius:10px;padding:8px 16px;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--purple);border-color:var(--purple);color:#fff}button:focus-visible{outline:3px solid var(--mango);outline-offset:2px}
+.top{display:grid;grid-template-columns:1.15fr 1fr;gap:20px}.trusted{background:var(--deep);color:#fff;border-radius:18px;padding:26px 30px}.trusted p{color:#e3d9f7}
+.number{font-size:112px;line-height:1;font-weight:800;color:var(--mango);margin:8px 0 6px;font-variant-numeric:tabular-nums}
+.card{background:#fff;border-radius:18px;padding:24px 28px}.claims div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--lilac);padding:9px 0}.claims b{font-size:27px;color:var(--red);font-variant-numeric:tabular-nums}.claims small{display:block;color:var(--soft);font-size:14.5px}
+.tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin:20px 0}.tiles b{display:block;font-size:36px;line-height:1.2;font-variant-numeric:tabular-nums}.todo{background:#fff3cf;border:2px dashed var(--mango)}.todo b{font-size:21px;margin:7px 0}
+.bars{display:grid;gap:12px}.bar{display:grid;grid-template-columns:130px 1fr 44px;gap:12px;align-items:center}.bar i{display:block;height:24px;border-radius:5px;background:var(--purple)}.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.week .bar i{background:var(--lilac)}.week .on i{background:var(--mango)}footer{margin-top:26px;color:var(--soft);font-size:14.5px}
+@media(max-width:760px){.top,.two,.tiles{grid-template-columns:1fr}.number{font-size:84px}.bar{grid-template-columns:100px 1fr 40px}}
+</style>
+<header><div><div class="brand"><span>Mango</span>Lane</div><img src="__LOGO__" alt="Zenaiz"></div></header>
+<main>
+<h1>How many orders did we deliver?</h1><p>Choose a day. Every number comes from the files your pipeline made.</p>
+<nav id="days" aria-label="Day"></nav>
+<section class="top"><div class="trusted"><h2 id="title"></h2><div class="number" id="trusted"></div><p>delivered orders, each counted once, with test orders set aside</p></div>
+<div class="card claims"><h2>What the three teams said</h2><div><span>App team<small>Counted every row</small></span><b id="app"></b></div><div><span>Stores team<small>Counted different order numbers</small></span><b id="stores"></b></div><div><span>Riders team<small>Counted rows marked delivered</small></span><b id="riders"></b></div></div></section>
+<section class="tiles"><div class="card">Sales<b id="sales"></b><p>delivered orders only</p></div><div class="card" id="lateCard">Late orders<b id="late"></b><p id="lateNote"></p></div><div class="card">Test orders set aside<b id="tests"></b><p>kept in a separate file</p></div></section>
+<section class="two"><div class="card"><h2>Delivered by store</h2><div class="bars" id="split"></div></div><div class="card"><h2>Delivered each day</h2><div class="bars week" id="week"></div></div></section>
+<footer>MangoLane is a fictional company. All orders are made-up practice data.</footer>
+</main>
+<script>
+const data=__DATA__,$=id=>document.getElementById(id);
+const bar=(name,count,max,on)=>`<div class="bar ${on?"on":""}"><span>${name}</span><i style="width:${count/max*100}%"></i><b>${count}</b></div>`;
+function show(n){const d=data[n];[...$("days").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===n));
+$("title").textContent=d.name+"’s trusted number";for(const key of ["app","stores","riders","tests"])$(key).textContent=d[key];$("trusted").textContent=d.delivered;$("sales").textContent="₹"+d.sales.toLocaleString("en-IN");
+const ready=d.late!==null;$("lateCard").classList.toggle("todo",!ready);$("late").textContent=ready?d.late:"Not added yet";$("lateNote").textContent=ready?"took more than 15 minutes":"You add this in step 6";
+$("split").innerHTML=d.split.map(s=>bar(s.name,s.count,Math.max(...d.split.map(x=>x.count)))).join("");$("week").innerHTML=data.map((x,i)=>bar(x.name,x.delivered,Math.max(...data.map(y=>y.delivered)),i===n)).join("")}
+data.forEach((d,i)=>{const b=document.createElement("button");b.textContent=d.name;b.onclick=()=>show(i);$("days").append(b)});show(0);
+</script>
+</html>
