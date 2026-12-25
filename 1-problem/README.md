@@ -9,8 +9,9 @@
 | | In this topic | Time |
 |:---:|---|---:|
 | <img src="../help/images/chat.svg" width="26" align="top" alt=""> | [Your first day](#story) | 10 min |
-| <img src="../help/images/read.svg" width="26" align="top" alt=""> | [What does a data engineer do?](#read) | 15 min |
-| <img src="../help/images/do.svg" width="26" align="top" alt=""> | [Be a detective](#do) | 25 min |
+| <img src="../help/images/read.svg" width="26" align="top" alt=""> | [How a tap becomes data](#read) | 10 min |
+| <img src="../help/images/do.svg" width="26" align="top" alt=""> | [Be a detective](#do) | 20 min |
+| <img src="../help/images/read.svg" width="26" align="top" alt=""> | [Meet the data](#data) | 10 min |
 | <img src="../help/images/check.svg" width="26" align="top" alt=""> | [Quick questions](#check) | 5 min |
 | <img src="../help/images/diary.svg" width="26" align="top" alt=""> | [Make your guess](#diary) | 5 min |
 
@@ -28,11 +29,9 @@ You have just found your chair when Nila, the manager, walks over. She looks wor
 >
 > I have a big meeting tomorrow. Can you find out who is right?”
 
-She puts a file on your screen. One month of orders. **51,202 rows.**
-
 <p><img src="../help/images/story.svg" width="100%" alt="The story in four pictures. Kavya orders mangoes and taps Pay twice. Her order M150000 is saved twice among 51,202 rows. Nila asks for one number and gets 1,529, 1,500 and 1,450. On your first day she asks you to find out who is right."></p>
 
-**This is your case.** You’ll solve it in this pre-work.
+**This is your case.**
 
 | Who | What they do |
 |---|---|
@@ -44,29 +43,27 @@ She puts a file on your screen. One month of orders. **51,202 rows.**
 
 <a name="read"></a>
 
-## <img src="../help/images/read.svg" width="30" align="top" alt=""> What does a data engineer do?
+## <img src="../help/images/read.svg" width="30" align="top" alt=""> How a tap becomes data
 
-Every tap in an app becomes data. When Kavya paid for her mangoes, the app wrote one row in a table.
+When Kavya paid for her mangoes, the app wrote one row in a table.
 
 <p><img src="../help/images/tap.svg" width="100%" alt="One tap on Pay becomes one row in a table, with the order number, time, store, amount, minutes and status."></p>
 
-Think of the apps you used today: food, travel, payments, videos. Each one writes millions of rows like this every day.
+Think of the apps you used today: food, travel, payments, videos. Each one writes rows like this, all day long.
 
-But the rows are messy. Phones freeze. Networks fail. People test things. If a manager uses messy data, she makes a wrong decision.
+But the rows are messy. Phones freeze. Networks fail. People test things. **A data engineer makes sure that people can trust the data.**
 
 <p><img src="../help/images/engineer.svg" width="100%" alt="The app makes messy data. The data engineer makes it clean and safe. The manager uses it to make a good decision."></p>
 
-**A data engineer makes sure people can trust the data.**
-
-A real example: if MangoLane thinks it delivered 1,529 orders, it may pay for deliveries that never happened.
+**Why it matters:** MangoLane pays riders for each delivery. If it believes the app team’s 1,529, it pays for deliveries that never happened.
 
 <a name="do"></a>
 
 ## <img src="../help/images/do.svg" width="30" align="top" alt=""> Be a detective
 
-You don’t need a computer skill for this. You only need sharp eyes.
+You don’t need a tool for this. You only need sharp eyes.
 
-Here are eight rows from Monday. **Find four things that look wrong.** Take your time.
+Here are eight rows from Monday. **Find four things that look wrong.**
 
 | order_id | time | store | rider | status | minutes | amount |
 |---|---|---|---|---|---:|---:|
@@ -79,7 +76,7 @@ Here are eight rows from Monday. **Find four things that look wrong.** Take your
 | M150003 | 7:46 am | Lake View | | delivered | 14 | 780 |
 | M150004 | 7:47 am | Market Square | Imran | delivered | 8 | 505 |
 
-*These rows are a small practice sample.*
+*This is a small practice sample.*
 
 <details><summary>Need a hint?</summary>
 
@@ -90,7 +87,7 @@ Compare the order numbers. Read the status column slowly. Look for empty places.
 <details><summary>See the four problems</summary>
 
 1. **M150000 is there twice.** Kavya tapped Pay two times.
-2. **`DELIVERED` and `delivered`** are the same thing, written in two ways.
+2. **`DELIVERED` and `delivered`** mean the same thing, but they are written in two ways.
 3. **TEST0256 is not a real order.** Someone was testing the app.
 4. **M150003 was delivered, but no rider is written.** The rider’s phone was offline.
 
@@ -104,11 +101,17 @@ Now count: **how many real orders were delivered in this small table?**
 
 **Five:** M149999, M150000, M150001, M150003 and M150004.
 
-You counted Kavya’s order once. You left out the test and the cancelled order. You just did data cleaning by eye!
+You counted Kavya’s order once. You left out the test and the cancelled order. That is data cleaning, and you did it by eye.
 
 </details>
 
-That was 8 rows. The real file has **51,202**. That is why you need tools.
+<a name="data"></a>
+
+## <img src="../help/images/read.svg" width="30" align="top" alt=""> Meet the data
+
+That was 8 rows. Nila’s real file has **51,202**, and it connects to two other tables.
+
+Open the **[data guide](../data/README.md)**. It shows every table and column. Take 10 minutes to look around, then come back.
 
 <a name="check"></a>
 
@@ -122,11 +125,11 @@ Once. Data is only a record of what happened, and records can be wrong.
 
 </details>
 
-**2. Did any of the three teams lie?**
+**2. An order has a `store_id` of S03. Where do you find the store’s name?**
 
 <details><summary>See the answer</summary>
 
-No. They counted in different ways. You’ll find out how in the SQL topic.
+In the **stores** table. S03 is Lake View. The `store_id` connects the two tables.
 
 </details>
 
