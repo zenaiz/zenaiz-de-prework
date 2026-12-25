@@ -44,6 +44,7 @@ You’ll work in **Databricks**, a tool that real data teams use. This is one of
 - **Go at your own pace.** About 1 hour a day for two weeks is comfortable.
 - **Nothing to install.** Everything opens in your browser. You need a laptop and internet.
 - **Everything is free.** Never enter a payment card.
+- **New to GitHub?** Use the [GitHub Guide](2-github/GitHub-Guide.pdf). It has pictures for every step.
 - **No marks.** You can’t break anything, so try things.
 - **Stuck for 15 minutes?** Open the [Help page](help/README.md), then ask your mentor.
 
