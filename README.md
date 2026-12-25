@@ -10,6 +10,10 @@ You don’t need any experience. You’ll learn a little GitHub, SQL, Python and
 
 <p><a href="1-problem/README.md"><img src="help/images/start.svg" width="320" alt="Start the case"></a></p>
 
+**New to GitHub?** Open this guide first. It shows every step with pictures.
+
+<p><a href="GitHub-Guide.pdf"><img src="help/images/github-guide.svg" width="100%" alt="GitHub Guide. Pages with real screenshots. Template, clone, push, pull and collaborators. Choose to open the PDF."></a></p>
+
 ## Your route
 
 Go from top to bottom. Choose a topic to open it.
@@ -44,7 +48,6 @@ You’ll work in **Databricks**, a tool that real data teams use. This is one of
 - **Go at your own pace.** About 1 hour a day for two weeks is comfortable.
 - **Nothing to install.** Everything opens in your browser. You need a laptop and internet.
 - **Everything is free.** Never enter a payment card.
-- **New to GitHub?** Use the [GitHub Guide](2-github/GitHub-Guide.pdf). It has pictures for every step.
 - **No marks.** You can’t break anything, so try things.
 - **Stuck for 15 minutes?** Open the [Help page](help/README.md), then ask your mentor.
 
