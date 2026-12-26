@@ -48,5 +48,5 @@ LIMIT 3
 
 ## Good reading
 
-- [Mode: SQL tutorial](https://mode.com/sql-tutorial/introduction-to-sql/). Do the basic part again with other data.
+- [PostgreSQL: aggregate functions](https://www.postgresql.org/docs/16/tutorial-agg.html). Another database, but the same `COUNT`, `GROUP BY` and `HAVING`.
 - [Databricks: SELECT](https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-qry-select). Find the five questions from this topic in one page.
