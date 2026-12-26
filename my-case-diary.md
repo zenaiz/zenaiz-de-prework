@@ -8,22 +8,26 @@ Add one line after each topic. Short is fine. Use your own words.
 
 My guess:
 
-## 3. Databricks
+## 2. Databricks
 
 The strangest thing I saw:
 
-## 4. SQL
+## 3. SQL
 
 Why the teams differed:
 
-## 5. Python for Data
+## 4. Python
+
+My three cleaning rules:
+
+## 5. PySpark
 
 The true number, and how I know:
 
-## 6. Pipeline Teaser
+## 6. Pipeline
 
 What surprised me:
 
-## 7. Tell the Manager
+## 7. Tell the manager
 
 What I learned:

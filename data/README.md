@@ -6,16 +6,16 @@ One month of orders from MangoLane, a grocery company with 12 stores. **All the 
 
 | File | What it holds | Rows | You use it in |
 |---|---|---:|---|
-| [orders.csv](orders.csv) | Every order in November 2026 | 51,202 | Topics 3 to 7 |
-| [stores.csv](stores.csv) | The 12 stores | 12 | Topics 3 to 7 |
-| [customers.csv](customers.csv) | The customers | 7,999 | Topics 3 to 7 |
+| [orders.csv](orders.csv) | Every order in November 2026 | 51,202 | Topics 2 to 7 |
+| [stores.csv](stores.csv) | The 12 stores | 12 | Topics 2 to 7 |
+| [customers.csv](customers.csv) | The customers | 7,999 | Topics 2 to 7 |
 | [new_orders.csv](new_orders.csv) | Orders for 1 December, a new day | 1,470 | Topic 6 only |
 
-You’ll upload these files to Databricks in [Topic 3](../3-databricks/README.md#upload). GitHub can’t preview **orders.csv** because it is large. That is normal.
+You’ll upload these files to Databricks in [Topic 2](../02-databricks/README.md#step-2). GitHub can’t preview **orders.csv** because it is large. That is normal.
 
 ## How the tables connect
 
-<p><img src="../help/images/tables.svg" width="100%" alt="Three tables. Customers connects to orders by customer_id. Stores connects to orders by store_id."></p>
+<p><img src="../support/images/tables.svg" width="100%" alt="Three tables. Customers connects to orders by customer_id. Stores connects to orders by store_id."></p>
 
 One customer can have many orders. One store can have many orders. Each order belongs to one customer and one store.
 
