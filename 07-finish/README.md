@@ -13,9 +13,9 @@ Go in order.
 | Step | What you do | File or place | Time |
 |:---:|---|---|---:|
 | <img src="../support/images/watch.svg" width="26" align="top" alt="Watch"> | [Watch: see the idea](#watch) | On this page | 5 min |
-| <img src="../support/images/follow.svg" width="26" align="top" alt="Follow"> **1** | [Make two charts](#step-1) | Notebook **9 Report** | 20 min |
+| <img src="../support/images/follow.svg" width="26" align="top" alt="Follow"> **1** | [Make two charts](#step-1) | Notebook **9 Report** | 15 min |
 | <img src="../support/images/try.svg" width="26" align="top" alt="Try"> **2** | [Try: your own chart and summary](#step-2) | Notebook **9 Report** | 20 min |
-| <img src="../support/images/try.svg" width="26" align="top" alt="Try"> **3** | [Try: save it to GitHub](#step-3) | This folder, in your copy | 10 min |
+| <img src="../support/images/try.svg" width="26" align="top" alt="Try"> **3** | [Try: send your first pull request](#step-3) | This folder, in your copy | 15 min |
 | <img src="../support/images/check.svg" width="26" align="top" alt="Check"> **4** | [Check: are you ready?](#step-4) | On GitHub | 5 min |
 
 <a name="watch"></a>
@@ -37,7 +37,7 @@ Nila’s meeting is in 30 minutes. She does not want to see your code.
 
 ## <img src="../support/images/follow.svg" width="30" align="top" alt="Follow"> Step 1, Follow: make two charts
 
-**Allow 20 minutes.** Open **9 Report** in Databricks. Make charts 1 and 2. Give each one a headline.
+**Allow 15 minutes.** Open **9 Report** in Databricks. Make charts 1 and 2. Give each one a headline.
 
 Your first chart should look like this. **Can you explain the waves and the peak?**
 
@@ -88,7 +88,9 @@ Any clear chart is a good answer. A manager should understand it in five seconds
 
 <a name="step-3"></a>
 
-### Step 3: Save it to GitHub (10 min)
+### Step 3: Send your first pull request (15 min)
+
+In a team, nobody changes the main copy alone. You put your work on a **branch**, a separate line of work. Then you open a **pull request**, which asks a teammate to check it.
 
 1. In Databricks, choose **File**, then **Export…**
 
@@ -100,7 +102,12 @@ Any clear chart is a good answer. A manager should understand it in five seconds
 
 3. In your GitHub copy, open the **07-finish** folder. Choose **Add file → Upload files** and drag in your notebook.
 
-4. Type the note `Add my report for Nila`. Choose **Commit changes**.
+4. Type the note `Add my report for Nila`.
+5. Below the note, choose **Create a new branch for this commit and start a pull request**. Then choose **Propose changes**.
+6. In the description, write one sentence: what should Nila know? Choose **Create pull request**.
+7. Send the link to your mentor.
+
+**Don’t choose Merge yet.** Your mentor reads it first. Merging adds your report to the main copy.
 
 <a name="check"></a>
 
@@ -108,7 +115,7 @@ Any clear chart is a good answer. A manager should understand it in five seconds
 
 ## <img src="../support/images/check.svg" width="30" align="top" alt="Check"> Step 4, Check: are you ready?
 
-Open your report on GitHub. Does each chart have a headline? Would Nila find the answer in five seconds?
+In your pull request, open **Files changed**. Beside your report, open the three-dot menu and choose **View file**. Does each chart have a headline? Would Nila find the answer in five seconds?
 
 ### Write in your diary
 
@@ -118,7 +125,7 @@ Add one line to **my-case-diary.md** in your GitHub copy.
 
 > *Example: A wrong number can look perfectly normal. You have to check.*
 
-> <img src="../support/images/check.svg" width="24" align="top" alt="Check"> **Done?** Your report and seven diary lines are on GitHub.
+> <img src="../support/images/check.svg" width="24" align="top" alt="Check"> **Done?** Your pull request is open, and your diary has seven lines.
 
 [Optional practice](optional_practice.md)
 
@@ -129,6 +136,7 @@ Add one line to **my-case-diary.md** in your GitHub copy.
 | If you see | What to do |
 |---|---|
 | `TABLE_OR_VIEW_NOT_FOUND` for **gold_daily** or **silver_orders** | Run **8 Pipeline** first. |
+| The report is not in **07-finish** | It waits in your pull request until your mentor merges it. |
 | No chart on GitHub | That is normal. The chart is still safe in Databricks. |
 
 <a name="ready"></a>

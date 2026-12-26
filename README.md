@@ -59,7 +59,7 @@ You’ll work in **Databricks**, a tool that real data teams use. This is one of
 - **Nothing to install.** Everything opens in your browser. You need a laptop, preferably with 16 GB RAM, and internet.
 - **Everything is free.** Never enter a payment card.
 - **Everyone completes Start here and Topics 1, 2, 6 and 7.** If you already know Topics 3 to 5, go straight to the practice tasks and missions.
-- **No marks.** You don’t submit screenshots or reports.
+- **No marks.** You send your mentor only one pull request, with your report.
 - **Stuck for 15 minutes?** Open the answer, then ask your mentor.
 
 ---

@@ -60,7 +60,7 @@ Open each notebook in Databricks. All of them work the same way:
 
 - **Follow** the worked examples. Do each small **Try it** change.
 - **Try** the practice tasks and the mission. You write these yourself.
-- **Check** your result with the lines that say *You should see*, or with the [answers](if-stuck/README.md).
+- **Check** each answer with the small cell below it. **PASS** is good. **FIX** tells you what to look at.
 
 > [!TIP]
 > **Stuck for 15 minutes?** Open the [explained answers](if-stuck/README.md).
@@ -136,6 +136,8 @@ Add one line to **my-case-diary.md** in your GitHub copy.
 | If you see | What to do |
 |---|---|
 | `TABLE_OR_VIEW_NOT_FOUND` for **orders**, **stores** or **customers** | [Upload that file](../02-databricks/README.md#step-2) again. Keep **workspace** and **default**, and check the table name. |
+| `name 'check' is not defined` | Run the first cell under **Practice**. |
+| The check looks at the wrong answer | It checks the last query you ran. Run your query again, then the check. |
 | `PARSE_SYNTAX_ERROR` | Look for a missing comma, quote or word near the place it shows. |
 | `UNRESOLVED_COLUMN` | A column name is spelled differently, or text has no quotes. Write `'delivered'`. |
 | `MISSING_AGGREGATION` | A column after `SELECT` is not in `GROUP BY`. Add it there. |

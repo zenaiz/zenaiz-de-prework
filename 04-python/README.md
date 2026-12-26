@@ -70,7 +70,7 @@ Open **5 Python 1 Basics**. You’ll use names, text, lists, dictionaries and `i
 
 Open **6 Python 2 Loops**. You’ll use loops and functions. The eight orders from your first day are back.
 
-**Your mission:** write one function that counts only the real deliveries.
+**Your mission:** write one function that counts only the real deliveries. The last cell tries it on tomorrow’s orders too.
 
 <a name="check"></a>
 
@@ -102,7 +102,7 @@ Add one line to **my-case-diary.md** in your GitHub copy.
 
 > *Example: Count each order once. Skip the tests. Read every spelling of delivered.*
 
-> <img src="../support/images/check.svg" width="24" align="top" alt="Check"> **Done?** Your function prints `Real deliveries: 5`.
+> <img src="../support/images/check.svg" width="24" align="top" alt="Check"> **Done?** Your function prints `Real deliveries: 5`, and the last cell says **PASS** three times.
 
 [Optional practice](optional_practice.md)
 
